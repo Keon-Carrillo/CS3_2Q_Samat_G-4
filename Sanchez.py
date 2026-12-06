@@ -1,4 +1,4 @@
-#Sanchez, Serene Beatriz C.
+#Sanchez, Serena Beatriz C.
 #9-Samat
 
 class Playlist:
